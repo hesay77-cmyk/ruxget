@@ -2,7 +2,9 @@
 
 **免费、无广告、不打扰的下载器：网页视频一键存为 MP4/MP3，可带字幕；大文件、网盘和 BT 可交给配套桌面版，断点续传。**
 
-- Chrome 扩展：在 [Chrome 应用商店](https://hidaydream.cloud/ruxget/) 安装
+Ruxget is a free, ad-free downloader for Windows 10/11 and Chrome: save web video as MP4/MP3 with subtitles; the desktop app handles large files, cloud drives and BitTorrent with resume. Completely free, no ads, no sign-up. Website: https://hidaydream.cloud/ruxget/en/
+
+- Chrome 扩展：在 [Chrome 应用商店](https://chromewebstore.google.com/detail/nlhoddnpmoakgikfpdmdkjmahcaokbcl) 安装
 - Windows 桌面版：[官网下载](https://hidaydream.cloud/ruxget/)，本仓库 [Releases](https://github.com/hesay77-cmyk/ruxget/releases/latest) 有同一安装包作为备用下载，装好后会通过官网自动更新
 
 本仓库只放安装包备用下载，不含源代码。
